@@ -1,16 +1,80 @@
-# React + Vite
+# React Todo List ✅
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> ⚛️ Learning project | Practicing React fundamentals and modern hooks
 
-Currently, two official plugins are available:
+A classic todo application rebuilt from scratch to practice React core concepts, hooks patterns, and component architecture. Built with Vite for fast development experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🎯 Purpose
 
-## React Compiler
+This project serves as my hands-on practice ground for mastering:
+- **React Hooks** (useState, useEffect, useReducer, useContext)
+- **Component composition** and prop drilling alternatives
+- **State management** patterns and best practices
+- **Event handling** and controlled components
+- **Local storage** persistence
+- **Modern tooling** with Vite
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- **Framework:** React 18
+- **Build Tool:** Vite
+- **Language:** JavaScript (ES6+)
+- **Styling:** CSS3
+- **Storage:** Browser Local Storage API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+### Completed
+- [x] Add new todos
+- [x] Mark todos as complete/incomplete
+- [x] Delete todos
+- [x] Filter by status (All, Active, Completed)
+- [x] Persist data with Local Storage
+- [x] Responsive design
+
+### Planned Enhancements
+- [ ] Edit existing todos
+- [ ] Drag and drop reordering
+- [ ] Categories/tags
+- [ ] Due dates
+- [ ] Dark mode
+- [ ] Keyboard shortcuts
+
+## 🧠 Key Learnings
+
+### React Concepts Practiced
+1. **Component Lifecycle:** Understanding useEffect and cleanup
+2. **State Management:** When to lift state up vs keep local
+3. **Controlled Components:** Managing form inputs in React way
+4. **Event Handling:** Proper event propagation and delegation
+5. **Conditional Rendering:** Efficient UI updates based on state
+
+### JavaScript Patterns
+- Array methods (map, filter, reduce)
+- Destructuring and spread operators
+- Template literals
+- Arrow functions and closures
+
+### Web APIs
+- Local Storage for data persistence
+- DOM manipulation through React refs
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 16+ and npm/yarn
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/Lucassilva027/react-todo-list.git
+
+# Navigate to project directory
+cd react-todo-list
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
